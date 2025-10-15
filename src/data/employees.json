@@ -1,0 +1,16 @@
+[
+  {
+    "id": "e1",
+    "name": "Juan Perez",
+    "hireDate": "2022-03-01",
+    "manualDays": null,
+    "grants": [{ "date": "2024-03-01", "days": 12 }]
+  },
+  {
+    "id": "e2",
+    "name": "María López",
+    "hireDate": "2020-07-15",
+    "manualDays": null,
+    "grants": [{ "date": "2024-07-15", "days": 14 }]
+  }
+]

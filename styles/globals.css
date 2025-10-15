@@ -1,0 +1,206 @@
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --accent: #1976d2;
+}
+html,
+body,
+#__next {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Inter, Roboto, Arial, sans-serif;
+  background: var(--bg);
+}
+.container {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 8px; /* reduce overall padding to allow panels closer to edge */
+}
+.card {
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+input,
+select,
+button {
+  /* let buttons size naturally but keep inputs comfortable */
+  min-height: 44px;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+button {
+  cursor: pointer;
+  white-space: nowrap; /* prevent long labels from wrapping */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.btn-danger {
+  background: #d32f2f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+
+.btn-danger:active,
+.btn-danger:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.18);
+}
+
+/* Toast styles (bottom-right) */
+.toast-root {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 6000;
+}
+.toast {
+  background: #222;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Two-column layout for forms/pages */
+.two-col {
+  display: flex;
+  gap: 4px; /* bring columns closer together */
+  width: 100%;
+}
+.col {
+  flex: 0 0 auto; /* left column takes only needed space */
+}
+.col-right {
+  flex: 1 1 auto; /* let right column expand to fill available space */
+}
+
+.col-right .card {
+  width: 100%;
+}
+
+/* full-bleed container to let content stretch to viewport edges */
+/* removed full-bleed behavior to keep content inside container */
+
+.action-group {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+.left-panel {
+  /* left panel minimal width now since form moved to modal */
+  flex: 0 0 auto;
+  margin-left: 0;
+}
+.col .form-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* move inputs and buttons to the left */
+}
+.form-left input[type="text"],
+.form-left input[type="date"],
+.form-left input[type="number"],
+.form-left input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+.form-left > div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.form-left .file-btn {
+  /* ensure same visual height as other buttons and left-aligned */
+  padding: 10px 14px;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  border: 1px solid #e6e6e6;
+  padding: 8px;
+  text-align: left;
+}
+/* let table columns size automatically to fill available space */
+
+/* Styled label to mimic button for file picker */
+.file-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  min-height: 44px;
+  border-radius: 6px;
+  background: #eee;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+.file-btn:hover {
+  background: #e6e6e6;
+}
+.file-input-hidden {
+  display: none;
+}
+.modal {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  z-index: 7000;
+}
+.modal.warn {
+  border-left: 6px solid #d32f2f;
+  background: #fff7f6;
+}
+
+.modal-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+.modal-grid .header {
+  font-weight: 600;
+  font-size: 13px;
+  color: #333;
+}
+.modal-grid input {
+  min-height: 40px;
+}
+.overlay {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 6900;
+}

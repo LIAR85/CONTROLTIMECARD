@@ -1,0 +1,27 @@
+{
+  "name": "control-vacaciones",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@mui/material": "5.14.0",
+    "@mui/icons-material": "5.14.0",
+    "@emotion/react": "11.11.1",
+    "@emotion/styled": "11.11.0",
+    "date-fns": "2.30.0",
+    "react-hook-form": "7.45.2",
+    "papaparse": "5.4.1",
+    "fullcalendar": "6.1.8",
+    "@fullcalendar/react": "6.1.8",
+    "@fullcalendar/daygrid": "6.1.8",
+    "@fullcalendar/interaction": "6.1.8"
+  }
+}
